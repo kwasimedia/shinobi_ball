@@ -1,3 +1,5 @@
+![Shinobi Ball — Iori at dusk](cover.jpg)
+
 # Shinobi Ball
 
 Three shinobi per side. Take the rooftops, break through the defense, and score five baskets before the other clan.
@@ -6,9 +8,11 @@ Three shinobi per side. Take the rooftops, break through the defense, and score 
 
 ## Play on Windows x64
 
-1. Download the game from the release assets, not GitHub's “Source code” links.
-2. Extract the entire game into a writable folder. Keep `ShinobiBall.exe` and `ShinobiBall.pck` together.
+1. Download both `.zip.001` and `.zip.002` into one folder, not GitHub's “Source code” links.
+2. Extract `.001` with 7-Zip (it reads both parts), or follow the release notes for Windows' built-in alternative. Keep `ShinobiBall.exe` and `ShinobiBall.pck` together.
 3. Run `PlayShinobiBall.exe` to play and check for updates. Or run `ShinobiBall.exe` directly to skip the update check. Godot is not required.
+
+For the **v0.1.0 desktop icon**, close the game and extract `ShinobiBall-0.1.0-Icons.zip` into the folder containing `ShinobiBall.pck`, replacing both executables. Right-click `PlayShinobiBall.exe` → Show more options → Send to → Desktop (create shortcut).
 
 The optional launcher contacts GitHub for the latest version and offers to open its release page. It never installs anything automatically. To update, close the game and extract the new release into a fresh folder. The Windows build is unsigned.
 
