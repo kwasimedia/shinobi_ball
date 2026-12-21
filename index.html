@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shinobi Ball — 3v3 Ninja Basketball | Kwasi Media Gaming</title>
+  <meta name="description" content="Play 3v3 ninja basketball across six Japanese villages. Meet the ten clans, learn their techniques and download Shinobi Ball for Windows.">
+  <meta property="og:image" content="https://kwasimedia.github.io/shinobi_ball/cover.jpg">
+  <meta name="theme-color" content="#100e11">
+  <link rel="icon" href="art/icon.png">
+  <link rel="preload" as="image" href="art/castle.webp">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="clans.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" d="M1 4l9-1.3V11H1zm10.5-1.5L23 1v10H11.5zM1 12.5h9v8.3L1 19.5zm10.5 0H23V23l-11.5-1.8z"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 14v6h18v-6"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="brand" viewBox="0 0 56 48"><path fill="currentColor" stroke="none" d="M10 3h13L12 45H0zm18 0h11L26 21 54 3H41L29 16l-7 9 14 20H21l-6-12zm2 22L56 8 39 25l11 20H39z"/></symbol>
+</svg>
+<header>
+  <div class="bar">
+    <a class="brand" href="#game"><svg><use href="#brand"/></svg><span>KWASI MEDIA<small>GAMING</small></span></a>
+    <nav id="nav"><a href="#game" aria-current="location">The game</a><a href="#clans">Clans</a><a href="#arenas">Arenas</a><a href="#guide">How to play</a></nav>
+    <a class="btn compact" href="#download"><svg><use href="#down"/></svg>Download</a>
+    <button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg><path d="M1 5h22M1 12h22M1 19h22"/></svg></button>
+  </div>
+</header>
+<main>
+  <section id="game" aria-label="Shinobi Ball">
+    <div class="sky"></div>
+    <div class="sun"></div>
+    <img id="hero" src="art/tono.webp" alt="Iori holding the Shinobi Ball" fetchpriority="high">
+    <div class="shade"></div>
+    <div id="petals" aria-hidden="true"></div>
+    <div class="lead">
+      <h1><img src="art/logo.webp" width="774" height="450" alt="Shinobi Ball"></h1>
+      <div class="kicker">3v3 Ninja Basketball</div>
+      <p>Take the rooftops. Unleash your clan’s skills.<br>First to five baskets wins.</p>
+      <div class="actions">
+        <a class="btn" href="#download"><svg><use href="#win"/></svg>Download for Windows</a>
+        <button class="btn outline" id="gallery"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="1"/><path d="m3 17 6-6 5 5 3-3 5 5"/><circle cx="16" cy="9" r="1"/></svg>Screenshots</button>
+      </div>
+    </div>
+    <div class="fighter">
+      <img id="badge" src="art/tono.png" alt="">
+      <div aria-live="polite"><strong id="fighter-name">Iori</strong><small id="fighter-clan">Tono clan</small></div>
+      <button class="prev" aria-label="Previous shinobi"><svg><use href="#arrow"/></svg></button>
+      <button class="next" aria-label="Next shinobi"><svg><use href="#arrow"/></svg></button>
+    </div>
+    <a href="#clans" class="explore" aria-label="Explore the clans"><svg><path d="m4 7 8 8 8-8"/></svg></a>
+  </section>
+  <section id="clans" class="paper">
+    <div class="wrap">
+      <div class="label">The roster</div><h2>Choose your clan</h2>
+      <div id="choices" role="group" aria-label="Select a clan"></div>
+      <div class="roster">
+        <div class="portrait"><img id="seal" alt=""><img id="player" alt="" loading="lazy"></div>
+        <div class="bio" aria-live="polite">
+          <div class="label" id="style"></div><h3 id="clan"></h3><p id="blurb"></p>
+          <h4>Clan techniques</h4><dl id="skills"></dl>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="arenas">
+    <div class="wrap">
+      <div class="label">Six arenas</div><h2>Beyond the court</h2>
+      <div id="stages"></div>
+    </div>
+  </section>
+  <section class="paper" id="guide">
+    <div class="wrap guide">
+      <div><div class="label">Field guide</div><h2>How to play</h2><a class="btn" href="#download"><svg><use href="#win"/></svg>Get the game</a></div>
+      <div>
+        <details open><summary>How do I win?</summary><p>Play three against three. Pass to an open teammate, take the high route over the rooftops and shoot at the opposing basket. First to five wins. Watch the minimap for mana and shuriken refills.</p></details>
+        <details><summary>Where should I start?</summary><p>Try Dojo / Training to practice movement and shots. Open Controls and Moves &amp; Skills in the pause menu for keyboard and controller bindings. Then take on Quick Match or enter a Clan Tournament.</p></details>
+        <details><summary>Can I play with friends?</summary><p>Yes. In 3v3 Online, one player selects Host Room, picks the arena and clans, and shares their IP privately. Up to five friends on the same version select Join Room and choose seats. AI fills open spots. Join before kickoff: the host leaving ends the match.</p><p>Online play is experimental. Use the host’s local IP on the same network. Over the internet the host needs reachable UDP port 24568. Some routers require port forwarding, and some connections can’t host directly.</p></details>
+        <details><summary>What do I need to run it?</summary><p>A 64-bit Windows PC with Vulkan graphics support. Allow at least 10 GB free while combining and extracting the files. You won’t need Godot or a GitHub account. Minimum hardware specifications haven’t been benchmarked.</p></details>
+        <details><summary>How do updates work?</summary><p>Launch PlayShinobiBall.exe to check for new releases as the game starts. Updates are manual. Close the game, download the latest version and extract it into a fresh folder.</p><a href="https://github.com/kwasimedia/shinobi_ball/releases">Release history ↗</a></details>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><span>© 2026 Kwasi Media Gaming</span><a href="https://github.com/kwasimedia/shinobi_ball/releases/latest">Latest release ↗</a><a href="#game">Back to top ↑</a></footer>
+<dialog id="download" aria-labelledby="download-title">
+  <button class="close" aria-label="Close downloads"><svg><use href="#close"/></svg></button>
+  <div class="label">Windows x64 · v0.1.0</div><h2 id="download-title">Download Shinobi Ball</h2>
+  <p>Download <b>both parts</b> into the same folder. Keep the original filenames. Total download: 3.1 GB.</p>
+  <div class="files">
+    <a class="btn" href="https://github.com/kwasimedia/shinobi_ball/releases/download/v0.1.0/ShinobiBall-0.1.0-Windows-x64.zip.001"><svg><use href="#down"/></svg>Part 1 · 1.99 GB</a>
+    <a class="btn" href="https://github.com/kwasimedia/shinobi_ball/releases/download/v0.1.0/ShinobiBall-0.1.0-Windows-x64.zip.002"><svg><use href="#down"/></svg>Part 2 · 1.10 GB</a>
+  </div>
+  <ol><li>Use <a href="https://www.7-zip.org/">7-Zip</a> to extract the <b>.001</b> file. It reads both parts automatically.</li><li>Open the extracted folder. Run <b>PlayShinobiBall.exe</b> to start the game and check for updates. Keep the .pck file beside the game.</li></ol>
+  <p class="note">Unsigned Windows build. For the optional desktop icon pack or instructions without 7-Zip, see the <a href="https://github.com/kwasimedia/shinobi_ball/releases/tag/v0.1.0">official release ↗</a>.</p>
+</dialog>
+<dialog id="viewer" aria-label="In-game screenshots">
+  <button class="close" aria-label="Close gallery"><svg><use href="#close"/></svg></button>
+  <img id="shot" alt="">
+  <div class="caption"><span id="count"></span><strong id="arena" aria-live="polite"></strong>
+    <button class="prev" aria-label="Previous screenshot"><svg><use href="#arrow"/></svg></button>
+    <button class="next" aria-label="Next screenshot"><svg><use href="#arrow"/></svg></button>
+  </div>
+</dialog>
+</body>
+</html>
