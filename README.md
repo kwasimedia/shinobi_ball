@@ -1,0 +1,28 @@
+# Shinobi Ball
+
+Three shinobi per side. Take the rooftops, break through the defense, and score five baskets before the other clan.
+
+**[Download the latest Windows release](https://github.com/kwasimedia/shinobi_ball/releases/latest)** · [Release history](https://github.com/kwasimedia/shinobi_ball/releases)
+
+## Play on Windows x64
+
+1. Download the game from the release assets, not GitHub's “Source code” links.
+2. Extract the entire game into a writable folder. Keep `ShinobiBall.exe` and `ShinobiBall.pck` together.
+3. Run `PlayShinobiBall.exe` to play and check for updates. Or run `ShinobiBall.exe` directly to skip the update check. Godot is not required.
+
+The optional launcher contacts GitHub for the latest version and offers to open its release page. It never installs anything automatically. To update, close the game and extract the new release into a fresh folder. The Windows build is unsigned.
+
+## 3v3 Online (experimental)
+
+One player hosts and plays. The host's computer runs the match; there is no separate matchmaking service. Use the same game version and play with people you trust.
+
+- **Host:** Select **3v3 Online → Host Room**, choose the stage and two different clans, then share your address privately. Wait for everyone to join before starting.
+- **Guests:** Enter the host's IP address and choose **Join Room**. Select an AI seat to move to it. Each side has three seats.
+- On a home network use the host computer's local IP. For internet play the host needs a reachable address and inbound **UDP 24568**. Some routers require port forwarding. Carrier-grade NAT can prevent direct connections; a private virtual LAN is another option.
+- Empty seats are filled by AI. Guests who disconnect are replaced by AI. No joining mid-match. The match continues while menus are open. Leaving as host ends the session.
+
+The numbered seat is your character for the match. Passing does not switch control online. Use the in-game **Controls** and **Moves & Skills** menus for keyboard and controller bindings.
+
+## Credits
+
+Made with [Godot Engine](https://godotengine.org/license/). [Godot third-party notices](https://github.com/godotengine/godot/blob/4.8-stable/COPYRIGHT.txt). The optional launcher uses [.NET](https://github.com/dotnet/runtime/blob/main/LICENSE.TXT).
