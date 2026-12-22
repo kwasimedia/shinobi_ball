@@ -4,9 +4,17 @@
 
 Three shinobi per side. Take the rooftops, break through the defense, and score five baskets before the other clan.
 
-**[Download the latest Windows release](https://github.com/kwasimedia/shinobi_ball/releases/latest)** · [Release history](https://github.com/kwasimedia/shinobi_ball/releases)
+**[Download ShinobiBallSetup.exe](https://github.com/kwasimedia/shinobi_ball/releases/download/v0.1.0/ShinobiBallSetup.exe)** · [Release history](https://github.com/kwasimedia/shinobi_ball/releases)
 
 ## Play on Windows x64
+
+1. Run `ShinobiBallSetup.exe` and choose **Install**. The installer uses .NET Framework 4.8 and downloads the latest stable game from GitHub (about 3.18 GB for v0.1.0). Allow 7 GB free. Setup and game are unsigned.
+2. Choose **Play**. No separate icon pack or ZIP utility is required. To resume an interrupted download, run setup again and use the same folder.
+3. Use the **Shinobi Ball** desktop shortcut. It checks for new releases and offers **Update & Play** or **Play current version**. Updates download the full build, verify it and switch versions only after extraction succeeds.
+
+Setup installs per user in `%LOCALAPPDATA%\Kwasi Media Gaming\Shinobi Ball` unless you change the location. To remove the game, close it and delete the installed game folder and shortcut. Manual installations are separate.
+
+### Manual download (optional alternative for v0.1.0)
 
 1. Download both `.zip.001` and `.zip.002` into one folder, not GitHub's “Source code” links.
 2. Extract `.001` with 7-Zip (it reads both parts), or follow the release notes for Windows' built-in alternative. Keep `ShinobiBall.exe` and `ShinobiBall.pck` together.

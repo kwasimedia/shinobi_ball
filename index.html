@@ -79,8 +79,8 @@
         <details open><summary>How do I win?</summary><p>Play three against three. Pass to an open teammate, take the high route over the rooftops and shoot at the opposing basket. First to five wins. Watch the minimap for mana and shuriken refills.</p></details>
         <details><summary>Where should I start?</summary><p>Try Dojo / Training to practice movement and shots. Open Controls and Moves &amp; Skills in the pause menu for keyboard and controller bindings. Then take on Quick Match or enter a Clan Tournament.</p></details>
         <details><summary>Can I play with friends?</summary><p>Yes. In 3v3 Online, one player selects Host Room, picks the arena and clans, and shares their IP privately. Up to five friends on the same version select Join Room and choose seats. AI fills open spots. Join before kickoff: the host leaving ends the match.</p><p>Online play is experimental. Use the host’s local IP on the same network. Over the internet the host needs reachable UDP port 24568. Some routers require port forwarding, and some connections can’t host directly.</p></details>
-        <details><summary>What do I need to run it?</summary><p>A 64-bit Windows PC with Vulkan graphics support. Allow at least 10 GB free while combining and extracting the files. You won’t need Godot or a GitHub account. Minimum hardware specifications haven’t been benchmarked.</p></details>
-        <details><summary>How do updates work?</summary><p>Launch PlayShinobiBall.exe to check for new releases as the game starts. Updates are manual. Close the game, download the latest version and extract it into a fresh folder.</p><a href="https://github.com/kwasimedia/shinobi_ball/releases">Release history ↗</a></details>
+        <details><summary>What do I need to run it?</summary><p>A 64-bit Windows PC with Vulkan graphics support and .NET Framework 4.8. Allow 7 GB of free space for setup. You won’t need Godot, 7-Zip or a GitHub account. Minimum hardware specifications haven’t been benchmarked.</p></details>
+        <details><summary>How do updates work?</summary><p>Open the desktop shortcut created by setup. When an update is available, choose <b>Update &amp; Play</b> to install it or keep playing your current version. Updates download the full game. If you installed manually, run setup once to get the new shortcut.</p><a href="https://github.com/kwasimedia/shinobi_ball/releases">Release history ↗</a></details>
       </div>
     </div>
   </section>
@@ -88,14 +88,13 @@
 <footer><span>© 2026 Kwasi Media Gaming</span><a href="https://github.com/kwasimedia/shinobi_ball/releases/latest">Latest release ↗</a><a href="#game">Back to top ↑</a></footer>
 <dialog id="download" aria-labelledby="download-title">
   <button class="close" aria-label="Close downloads"><svg><use href="#close"/></svg></button>
-  <div class="label">Windows x64 · v0.1.0</div><h2 id="download-title">Download Shinobi Ball</h2>
-  <p>Download <b>both parts</b> into the same folder. Keep the original filenames. Total download: 3.1 GB.</p>
+  <div class="label">Windows x64</div><h2 id="download-title">Install Shinobi Ball</h2>
+  <p>One installer handles the game, icons and desktop shortcut. No manual extraction.</p>
   <div class="files">
-    <a class="btn" href="https://github.com/kwasimedia/shinobi_ball/releases/download/v0.1.0/ShinobiBall-0.1.0-Windows-x64.zip.001"><svg><use href="#down"/></svg>Part 1 · 1.99 GB</a>
-    <a class="btn" href="https://github.com/kwasimedia/shinobi_ball/releases/download/v0.1.0/ShinobiBall-0.1.0-Windows-x64.zip.002"><svg><use href="#down"/></svg>Part 2 · 1.10 GB</a>
+    <a class="btn" href="https://github.com/kwasimedia/shinobi_ball/releases/download/v0.1.0/ShinobiBallSetup.exe"><svg><use href="#down"/></svg>Download Windows installer</a>
   </div>
-  <ol><li>Use <a href="https://www.7-zip.org/">7-Zip</a> to extract the <b>.001</b> file. It reads both parts automatically.</li><li>Open the extracted folder. Run <b>PlayShinobiBall.exe</b> to start the game and check for updates. Keep the .pck file beside the game.</li></ol>
-  <p class="note">Unsigned Windows build. For the optional desktop icon pack or instructions without 7-Zip, see the <a href="https://github.com/kwasimedia/shinobi_ball/releases/tag/v0.1.0">official release ↗</a>.</p>
+  <ol><li>Run <b>ShinobiBallSetup.exe</b> and choose <b>Install</b>. Setup downloads about 3.18 GB. Allow 7 GB free.</li><li>Select <b>Play</b>. Next time, use the Shinobi Ball desktop shortcut to check for updates.</li></ol>
+  <p class="note">The installer and game are unsigned. Windows may show a publisher warning. For manual installation, see the <a href="https://github.com/kwasimedia/shinobi_ball/releases/latest">official release ↗</a>.</p>
 </dialog>
 <dialog id="viewer" aria-label="In-game screenshots">
   <button class="close" aria-label="Close gallery"><svg><use href="#close"/></svg></button>
