@@ -77,10 +77,10 @@
       <div><div class="label">Field guide</div><h2>How to play</h2><a class="btn" href="#download"><svg><use href="#win"/></svg>Get the game</a></div>
       <div>
         <details open><summary>How do I win?</summary><p>Play three against three. Pass to an open teammate, take the high route over the rooftops and shoot at the opposing basket. First to five wins. Watch the minimap for mana and shuriken refills.</p></details>
-        <details><summary>Where should I start?</summary><p>Try Dojo / Training to practice movement and shots. Open Controls and Moves &amp; Skills in the pause menu for keyboard and controller bindings. Then take on Quick Match or enter a Clan Tournament.</p></details>
-        <details><summary>Can I play with friends?</summary><p>Yes. In 3v3 Online, one player selects Host Room, picks the arena and clans, and shares their IP privately. Up to five friends on the same version select Join Room and choose seats. AI fills open spots. Join before kickoff: the host leaving ends the match.</p><p>Online play is experimental. Use the host’s local IP on the same network. Over the internet the host needs reachable UDP port 24568. Some routers require port forwarding, and some connections can’t host directly.</p></details>
+        <details><summary>Where should I start?</summary><p>Try Dojo / Training to practice movement and shots. Open Options from the title or pause menu to change controller and keyboard bindings or adjust master, music and effects volume. Check Moves &amp; Skills while paused to learn your clan’s techniques.</p></details>
+        <details><summary>Can I play with friends?</summary><p>Yes. In 3v3 Online, choose Host Room. Share the local code on the same network or select Create internet code for friends elsewhere. Up to five friends on the same version can paste the code, select Join Room and choose seats. AI fills empty spots. Join before the match starts.</p><p>Internet codes include the host’s public IPv4 address, looked up through ipify.org. Share privately. This is direct, experimental multiplayer without a relay. The host may need to forward UDP 24568. Some networks can’t host directly. The match ends if the host leaves.</p></details>
         <details><summary>What do I need to run it?</summary><p>A 64-bit Windows PC with Vulkan graphics support and .NET Framework 4.8. Allow 7 GB of free space for setup. You won’t need Godot, 7-Zip or a GitHub account. Minimum hardware specifications haven’t been benchmarked.</p></details>
-        <details><summary>How do updates work?</summary><p>Open the desktop shortcut created by setup. When an update is available, choose <b>Update &amp; Play</b> to install it or keep playing your current version. Updates download the full game. If you installed manually, run setup once to get the new shortcut.</p><a href="https://github.com/kwasimedia/shinobi_ball/releases">Release history ↗</a></details>
+        <details><summary>How do updates work?</summary><p>Open the desktop shortcut created by setup. When an update is available, choose <b>Update &amp; Play</b> or keep playing your current version. The new installer downloads just the changes when a matching patch is available. Otherwise it downloads the full build.</p><p>Using the original v0.1.0 installer? Your shortcut still works but downloads the full game. Run the new installer once for smaller updates. If you installed manually, use setup to create a managed install.</p><a href="https://github.com/kwasimedia/shinobi_ball/releases">Release history ↗</a></details>
       </div>
     </div>
   </section>
@@ -91,9 +91,10 @@
   <div class="label">Windows x64</div><h2 id="download-title">Install Shinobi Ball</h2>
   <p>One installer handles the game, icons and desktop shortcut. No manual extraction.</p>
   <div class="files">
-    <a class="btn" href="https://github.com/kwasimedia/shinobi_ball/releases/download/v0.1.0/ShinobiBallSetup.exe"><svg><use href="#down"/></svg>Download Windows installer</a>
+    <a class="btn" href="https://github.com/kwasimedia/shinobi_ball/releases/download/v0.1.1/ShinobiBallSetup.exe"><svg><use href="#down"/></svg>Download Windows installer</a>
   </div>
-  <ol><li>Run <b>ShinobiBallSetup.exe</b> and choose <b>Install</b>. Setup downloads about 3.18 GB. Allow 7 GB free.</li><li>Select <b>Play</b>. Next time, use the Shinobi Ball desktop shortcut to check for updates.</li></ol>
+  <p><b>Updating from v0.1.0?</b> Run this new installer and select <b>Update &amp; Play</b> for the 1.49 MB patch. For a custom install, choose your existing Shinobi Ball folder. Allow 4 GB free.</p>
+  <p><b>First time?</b> Run <b>ShinobiBallSetup.exe</b> and choose <b>Install</b>, then <b>Play</b>. The game downloads about 3.1 GB. Allow 7 GB free.</p>
   <p class="note">The installer and game are unsigned. Windows may show a publisher warning. For manual installation, see the <a href="https://github.com/kwasimedia/shinobi_ball/releases/latest">official release ↗</a>.</p>
 </dialog>
 <dialog id="viewer" aria-label="In-game screenshots">
